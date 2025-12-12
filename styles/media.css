@@ -1,0 +1,42 @@
+@media (max-width: 1140px) {
+    .shop__gallery {
+        display: flex;
+        flex-direction: column;
+        align-items: center;   
+    }
+
+    .shop__gallery-item {
+        width: clamp(340px, 49vw, 540px);
+        height: clamp(300px, 35vw, 400px);
+    }
+
+    .bestsellers__cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .bestsellers__cards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .footer__list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: clamp(40px, 11,9px, 136px);
+    }
+}
+
+@media (max-width: 480px) {
+    .header__nav-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: clamp(8px, 3vw, 16px);
+    }
+
+    .footer__list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: clamp(8px, 3vw, 16px);
+    }
+}
