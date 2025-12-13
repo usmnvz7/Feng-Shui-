@@ -6,8 +6,8 @@
     }
 
     .shop__gallery-item {
-        width: clamp(340px, 49vw, 540px);
-        height: clamp(300px, 35vw, 400px);
+        width: 100%;
+        height: 300px
     }
 
     .bestsellers__cards {
